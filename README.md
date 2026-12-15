@@ -11,10 +11,10 @@ Python · SQL · Tableau · Excel · Google Colab · HTML CSS · JAVA
 ### ☕ Coffee Shop Sales Analysis
 Analisis penjualan coffee shop: jam tersibuk, kategori terlaris, dan produk teratas.
 
-[![Preview](https://github.com/DewansyahPixel/Coffee_Shop_Sales_Analysis/blob/main/dashboard.png)
+![Preview](https://github.com/DewansyahPixel/Coffee_Shop_Sales_Analysis/blob/main/dashboard.png)
 
 📊 [Dashboard Tableau](https://public.tableau.com/views/Book1_Fixed_17973397628910/CoffeeShopDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-📂 [Repo](https://github.com/USERNAME/coffee-shop-sales-analysis)
+📂 [Repo](https://github.com/DewansyahPixel/Coffee_Shop_Sales_Analysis)
 
 ---
 
