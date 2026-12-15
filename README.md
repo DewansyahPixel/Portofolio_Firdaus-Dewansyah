@@ -23,6 +23,6 @@ Analisis penjualan coffee shop: jam tersibuk, kategori terlaris, dan produk tera
 ### 🌡️ Weather Forecasting: Prediksi Suhu 6 Jam ke Depan
 Regresi linear terregularisasi dengan lag features dan validasi kronologis. RMSE 0,88 °C, R² 0,857.
 
-[![Preview](https://raw.githubusercontent.com/USERNAME/weather-forecasting-6h-temperature/main/preview.png)](https://github.com/DewansyahPixel/Weather_Forecasting_6h_Temperature/blob/main/preview.png)
+![Preview](https://github.com/DewansyahPixel/Weather_Forecasting_6h_Temperature/blob/main/preview.png)
 
-🐍 [Notebook Colab](https://colab.research.google.com/drive/1X5pMROQwN9vfai6Z8Y2HBPQlwpuDkKe6?usp=sharing) · 📂 [Repo](https://github.com/USERNAME/weather-forecasting-6h-temperature)
+🐍 [Notebook Colab](https://colab.research.google.com/drive/1X5pMROQwN9vfai6Z8Y2HBPQlwpuDkKe6?usp=sharing) · 📂 [Repo](https://github.com/DewansyahPixel/Weather_Forecasting_6h_Temperature/tree/main)
